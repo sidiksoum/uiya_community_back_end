@@ -1,4 +1,4 @@
-# LeRéseau — Backend API
+# UIYA ALUMNI — Backend API
 
 > Plateforme éducative et professionnelle pour étudiants, mentors et institutions.
 
@@ -155,7 +155,7 @@ STRIPE_SECRET_KEY=...
 
 ## Tous les Endpoints API
 
-### 🔐 Auth — `/api/auth`
+### Auth — `/api/auth`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -171,7 +171,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 👤 Users — `/api/users`
+###  Users — `/api/users`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -195,7 +195,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 📰 Feed — `/api/feed`
+###  Feed — `/api/feed`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -207,7 +207,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 📚 Documents — `/api/documents`
+###  Documents — `/api/documents`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -217,7 +217,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 🎓 Opportunités — `/api/opportunities`
+###  Opportunités — `/api/opportunities`
 
 | Méthode | Route | Description |
 |---|---|---|
@@ -226,7 +226,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 💬 Forum — `/api/forum`
+###  Forum — `/api/forum`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -241,7 +241,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 🌐 Réseau — `/api/network`
+###  Réseau — `/api/network`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -252,7 +252,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 💬 Chat Privé — `/api/chat`
+###  Chat Privé — `/api/chat`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -263,7 +263,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 🔔 Notifications — `/api/notifications`
+###  Notifications — `/api/notifications`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -273,7 +273,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 🤖 Chatbot IA — `/api/chatbot`
+###  Chatbot IA — `/api/chatbot`
 
 | Méthode | Route | Description | Auth |
 |---|---|---|---|
@@ -281,7 +281,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 📢 Publication Premium (Users) — `/api/publishing`
+### Publication Premium (Users) — `/api/publishing`
 
 > Réservé aux `professional` et `institution` avec `isPremium = True`
 
@@ -297,7 +297,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-### 🛡️ Admin — `/api/admin`
+###  Admin — `/api/admin`
 
 #### Users `/api/admin/users`
 | Méthode | Route | Description |
@@ -346,7 +346,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-## ⚡ WebSocket (Socket.IO)
+## WebSocket (Socket.IO)
 
 | Événement | Description |
 |---|---|
@@ -358,7 +358,7 @@ STRIPE_SECRET_KEY=...
 
 ---
 
-## 🔮 Fonctionnalités à Venir
+##  Fonctionnalités à Venir
 
 ### 1. Algorithme de Recommandation (LinkedIn/TikTok Style)
 
@@ -406,14 +406,14 @@ def get_recommended_feed(db, current_user):
 ### 2. Notifications Push Email (LinkedIn Style)
 
 Templates email automatiques prévus :
-- ✉️ **Nouvelle demande d'ami** : "X vous a envoyé une invitation"
-- 👍 **Like sur post** : "X a aimé votre publication"
-- 🎓 **Nouveau mentor recommandé** : "Découvrez des mentors dans votre domaine"
-- 📚 **Nouveau document** : "Un nouveau document dans votre domaine vient d'être ajouté"
-- 🏆 **Certification approuvée** : "Félicitations ! Votre statut de Mentor Certifié est activé"
-- 💎 **Premium activé** : "Votre compte Premium est maintenant actif"
-- 🎯 **Nouvelle bourse** : Alertes hebdomadaires sur les nouvelles opportunités
-- 💰 **Nouvelle offre d'emploi** : Alertes hebdomadaires sur les nouvelles offres d'emploi
+-  **Nouvelle demande d'ami** : "X vous a envoyé une invitation"
+-  **Like sur post** : "X a aimé votre publication"
+-  **Nouveau mentor recommandé** : "Découvrez des mentors dans votre domaine"
+-  **Nouveau document** : "Un nouveau document dans votre domaine vient d'être ajouté"
+-  **Certification approuvée** : "Félicitations ! Votre statut de Mentor Certifié est activé"
+-  **Premium activé** : "Votre compte Premium est maintenant actif"
+-  **Nouvelle bourse** : Alertes hebdomadaires sur les nouvelles opportunités
+-  **Nouvelle offre d'emploi** : Alertes hebdomadaires sur les nouvelles offres d'emploi
 
 ### 3. Système de Points / Gamification
 - Points gagnés : post liké, commentaire, connexion réseau, téléchargement document
@@ -509,7 +509,7 @@ scheduler.start()
 
 ---
 
-## 🚀 DevOps & Déploiement
+##  DevOps & Déploiement
 
 ### Lancement Local
 
@@ -548,7 +548,7 @@ uvicorn app.main:sio_app --reload
 | `OPENROUTER_API_KEY` | [openrouter.ai/keys](https://openrouter.ai/keys) |
 
 
-## 📊 Documentation Interactive
+##  Documentation Interactive
 
 Une fois le serveur lancé, accédez à :
 - **Swagger UI** : `http://localhost:8000/docs`
@@ -556,4 +556,4 @@ Une fois le serveur lancé, accédez à :
 
 ---
 
-*Développé avec ❤️ pour l'écosystème éducatif et professionnel.*
+*Développé pour l'écosystème éducatif et professionnel.*
