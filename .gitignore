@@ -1,0 +1,19 @@
+# Variables d'environnement
+.env
+
+# Python & tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+
+# Bases locales
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
